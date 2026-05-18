@@ -1,6 +1,6 @@
 # AR Küp Yerleştirme Uygulaması
 
-Bu proje, bilgisayar kamerası üzerinden alınan gerçek zamanlı video akışı üzerinde el hareketleriyle sanal izometrik küpler yerleştirilmesine ve yönetilmesine olanak tanıyan bir artırılmış gerçeklik (AR) uygulamasıdır. Bir hafta sonu projesi olarak geliştirilmiştir.
+Bu proje, bilgisayar kamerası üzerinden alınan gerçek zamanlı video akışı üzerinde el hareketleriyle sanal izometrik küpler yerleştirilmesine ve yönetilmesine olanak tanıyan bir artırılmış gerçeklik (AR) uygulamasıdır. Yapay zeka destekli bir "vibe coding" çalışması ve bir hafta sonu projesi olarak geliştirilmiştir.
 
 Uygulama, kullanıcının el hareketlerini tespit etmek için bilgisayarlı görü modelleri kullanır ve tespit edilen hareketlere göre ekrana dinamik 3D görünümlü izometrik küpler çizer.
 
@@ -64,4 +64,4 @@ Uygulama çalışırken kamera karşısında elinizi göstererek aşağıdaki ko
    ```
 
 ---
-Bu çalışma bir hafta sonu projesidir.
+Bu çalışma yapay zeka destekli bir vibe coding ve hafta sonu projesidir.
